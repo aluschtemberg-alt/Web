@@ -28,6 +28,10 @@
     <!-- Custom markers -->
     <script type="text/javascript" src="custom.markers.js"></script>
 
+    <!-- World planner: zones, cities, waypoints -->
+    <script type="text/javascript" src="plan.data.js"></script>
+    <script type="text/javascript" src="planner.js"></script>
+
     <!-- uNmINeD JS and CSS -->
     <script type="text/javascript" src="unmined.js"></script>
     <link rel="stylesheet" type="text/css" href="index.css">
@@ -53,6 +57,8 @@
 
         const mapElement = document.getElementById('map');
         const unmined = new Unmined(mapElement, UnminedMapProperties, UnminedRegions);
+
+        WorldPlanner(unmined);
 
 
     </script>
