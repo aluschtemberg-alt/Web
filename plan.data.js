@@ -1,656 +1,136 @@
-// Elarion world plan (proposed). Edit by hand, or draw on the map and use Export to regenerate this file.
-// Coordinates are block coordinates (x, z).
+// Hearth map (world: Evergarden). Region zones are traced from regionGreetingsMask.js, so they match the server greetings.
+// Cities and waypoints are proposals: rename, move or delete them in the planner. Coordinates are block coordinates (x, z).
 window.WorldPlan = {
   "zones": [
     {
-      "name": "Frostpine Highlands",
+      "name": "Frostveil Reach",
       "type": "wild",
-      "color": "#00bcd4",
+      "color": "#4cbfb6",
       "points": [
         [
-          282,
-          660
-        ],
-        [
-          488,
-          490
-        ],
-        [
-          488,
-          259
-        ],
-        [
-          779,
-          187
-        ],
-        [
-          1119,
-          174
-        ],
-        [
-          1338,
-          162
-        ],
-        [
-          1532,
-          235
-        ],
-        [
-          1557,
-          357
-        ],
-        [
-          1459,
-          551
-        ],
-        [
-          1289,
-          599
-        ],
-        [
-          998,
-          624
-        ],
-        [
-          779,
-          745
-        ],
-        [
-          537,
-          769
-        ],
-        [
-          367,
-          745
+          1292,
+          136
         ]
       ]
     },
     {
-      "name": "Greenvale",
+      "name": "Verdant Spine",
       "type": "wild",
-      "color": "#cddc39",
+      "color": "#bfad33",
       "points": [
         [
-          974,
-          575
-        ],
-        [
-          1144,
-          514
-        ],
-        [
-          1374,
-          599
-        ],
-        [
-          1399,
-          794
-        ],
-        [
-          1289,
-          842
-        ],
-        [
-          1119,
-          903
-        ],
-        [
-          1047,
-          769
-        ],
-        [
-          998,
-          672
+          1300,
+          144
         ]
       ]
     },
     {
-      "name": "Stoneridge Mountains",
+      "name": "Emberfall Badlands",
       "type": "wild",
-      "color": "#e91e63",
+      "color": "#d35b30",
       "points": [
         [
-          925,
-          1012
-        ],
-        [
-          1119,
-          903
-        ],
-        [
-          1289,
-          842
-        ],
-        [
-          1338,
-          939
-        ],
-        [
-          1241,
-          1109
-        ],
-        [
-          1119,
-          1255
-        ],
-        [
-          974,
-          1231
-        ],
-        [
-          889,
-          1134
+          724,
+          1184
         ]
       ]
     },
     {
-      "name": "Mosshaven Isle",
+      "name": "Sunscar Dunes",
       "type": "wild",
-      "color": "#ff9800",
+      "color": "#dc5891",
       "points": [
         [
-          1229,
-          1194
-        ],
-        [
-          1326,
-          1158
-        ],
-        [
-          1423,
-          1097
-        ],
-        [
-          1472,
-          1109
-        ],
-        [
-          1447,
-          1231
-        ],
-        [
-          1362,
-          1377
-        ],
-        [
-          1302,
-          1425
-        ],
-        [
-          1241,
-          1352
+          1436,
+          1344
         ]
       ]
     },
     {
-      "name": "Redrock Badlands",
+      "name": "Golden Expanse",
       "type": "wild",
-      "color": "#3f51b5",
+      "color": "#dbc957",
       "points": [
         [
-          415,
-          1401
-        ],
-        [
-          537,
-          1316
-        ],
-        [
-          658,
-          1389
-        ],
-        [
-          779,
-          1522
-        ],
-        [
-          949,
-          1619
-        ],
-        [
-          1071,
-          1717
-        ],
-        [
-          1083,
-          1814
-        ],
-        [
-          998,
-          1911
-        ],
-        [
-          779,
-          1959
-        ],
-        [
-          585,
-          1887
-        ],
-        [
-          415,
-          1814
-        ],
-        [
-          379,
-          1668
+          1996,
+          96
         ]
       ]
     },
     {
-      "name": "Sunscar Desert",
+      "name": "Cinder Mesa",
       "type": "wild",
-      "color": "#9c27b0",
+      "color": "#ce6816",
       "points": [
         [
-          731,
-          1292
-        ],
-        [
-          1010,
-          1316
-        ],
-        [
-          1241,
-          1486
-        ],
-        [
-          1435,
-          1522
-        ],
-        [
-          1581,
-          1437
-        ],
-        [
-          1617,
-          1547
-        ],
-        [
-          1557,
-          1668
-        ],
-        [
-          1569,
-          1850
-        ],
-        [
-          1435,
-          1887
-        ],
-        [
-          1241,
-          1850
-        ],
-        [
-          1095,
-          1826
-        ],
-        [
-          1071,
-          1704
-        ],
-        [
-          901,
-          1571
-        ],
-        [
-          779,
-          1449
+          2244,
+          64
         ]
       ]
     },
     {
-      "name": "Dunes of Kharis",
+      "name": "Crystal Highlands",
       "type": "wild",
-      "color": "#2196f3",
+      "color": "#694cbf",
       "points": [
         [
-          1642,
-          332
-        ],
-        [
-          1678,
-          223
-        ],
-        [
-          1836,
-          150
-        ],
-        [
-          1994,
-          138
-        ],
-        [
-          2115,
-          259
-        ],
-        [
-          2237,
-          381
-        ],
-        [
-          2382,
-          429
-        ],
-        [
-          2455,
-          527
-        ],
-        [
-          2382,
-          672
-        ],
-        [
-          2261,
-          818
-        ],
-        [
-          2188,
-          769
-        ],
-        [
-          2164,
-          660
-        ],
-        [
-          2237,
-          612
-        ],
-        [
-          2139,
-          575
-        ],
-        [
-          2018,
-          612
-        ],
-        [
-          1775,
-          563
-        ],
-        [
-          1666,
-          514
+          2604,
+          512
         ]
       ]
     },
     {
-      "name": "Ember Mesa",
+      "name": "Heartwood",
       "type": "wild",
-      "color": "#7c4dff",
+      "color": "#62bf42",
       "points": [
         [
-          2006,
-          126
-        ],
-        [
-          2528,
-          102
-        ],
-        [
-          2686,
-          174
-        ],
-        [
-          2698,
-          381
-        ],
-        [
-          2649,
-          417
-        ],
-        [
-          2771,
-          466
-        ],
-        [
-          2856,
-          599
-        ],
-        [
-          2795,
-          672
-        ],
-        [
-          2625,
-          587
-        ],
-        [
-          2504,
-          539
-        ],
-        [
-          2431,
-          417
-        ],
-        [
-          2309,
-          393
-        ],
-        [
-          2152,
-          332
-        ],
-        [
-          2091,
-          247
+          1892,
+          664
         ]
       ]
     },
     {
-      "name": "Heartland",
+      "name": "Whitepine Coast",
       "type": "wild",
-      "color": "#ffeb3b",
+      "color": "#48bf79",
       "points": [
         [
-          1751,
-          721
-        ],
-        [
-          1897,
-          672
-        ],
-        [
-          2091,
-          697
-        ],
-        [
-          2188,
-          769
-        ],
-        [
-          2309,
-          891
-        ],
-        [
-          2370,
-          1037
-        ],
-        [
-          2322,
-          1158
-        ],
-        [
-          2164,
-          1182
-        ],
-        [
-          1994,
-          1243
-        ],
-        [
-          1872,
-          1158
-        ],
-        [
-          1678,
-          1109
-        ],
-        [
-          1629,
-          1049
-        ],
-        [
-          1727,
-          891
+          2348,
+          1232
         ]
       ]
     },
     {
-      "name": "Skyspire Peaks",
+      "name": "Sky Isle",
       "type": "wild",
-      "color": "#ff5722",
+      "color": "#4ca3bf",
       "points": [
         [
-          2407,
-          599
-        ],
-        [
-          2649,
-          539
-        ],
-        [
-          2771,
-          624
-        ],
-        [
-          2819,
-          818
-        ],
-        [
-          2747,
-          988
-        ],
-        [
-          2601,
-          1012
-        ],
-        [
-          2455,
-          964
-        ],
-        [
-          2407,
-          842
-        ],
-        [
-          2455,
-          721
+          3036,
+          192
         ]
       ]
     },
     {
-      "name": "Eastwood",
+      "name": "Lone Islet",
       "type": "wild",
-      "color": "#26a69a",
+      "color": "#96c230",
       "points": [
         [
-          2346,
-          1012
-        ],
-        [
-          2552,
-          1037
-        ],
-        [
-          2747,
-          988
-        ],
-        [
-          2868,
-          1061
-        ],
-        [
-          2917,
-          1207
-        ],
-        [
-          2722,
-          1316
-        ],
-        [
-          2552,
-          1377
-        ],
-        [
-          2382,
-          1401
-        ],
-        [
-          2346,
-          1231
+          1572,
+          752
         ]
       ]
     },
     {
-      "name": "Glacier Reach",
+      "name": "Mossback Isle",
       "type": "wild",
-      "color": "#00e676",
+      "color": "#4cb5bf",
       "points": [
         [
-          1678,
-          1717
-        ],
-        [
-          1714,
-          1571
-        ],
-        [
-          1824,
-          1474
-        ],
-        [
-          1969,
-          1401
-        ],
-        [
-          2115,
-          1425
-        ],
-        [
-          2261,
-          1474
-        ],
-        [
-          2407,
-          1449
-        ],
-        [
-          2552,
-          1401
-        ],
-        [
-          2698,
-          1352
-        ],
-        [
-          2795,
-          1522
-        ],
-        [
-          2747,
-          1717
-        ],
-        [
-          2577,
-          1814
-        ],
-        [
-          2285,
-          1887
-        ],
-        [
-          2091,
-          1887
-        ],
-        [
-          1897,
-          1862
-        ],
-        [
-          1751,
-          1814
+          1436,
+          1080
         ]
       ]
     },
@@ -772,7 +252,7 @@ window.WorldPlan = {
       ]
     },
     {
-      "name": "Mosshaven",
+      "name": "Mossport",
       "type": "city",
       "color": "#e74c3c",
       "points": [
@@ -967,7 +447,7 @@ window.WorldPlan = {
       ]
     },
     {
-      "name": "Heartwood",
+      "name": "Greenhold",
       "type": "city",
       "color": "#e74c3c",
       "points": [
@@ -1006,41 +486,41 @@ window.WorldPlan = {
       ]
     },
     {
-      "name": "Skyspire Abbey",
+      "name": "Crystal Abbey",
       "type": "city",
       "color": "#e74c3c",
       "points": [
         [
-          2708,
-          828
+          2735,
+          870
         ],
         [
-          2659,
-          877
+          2686,
+          919
         ],
         [
-          2591,
-          877
+          2618,
+          919
         ],
         [
-          2542,
-          828
+          2569,
+          870
         ],
         [
-          2542,
-          760
+          2569,
+          802
         ],
         [
-          2591,
-          711
+          2618,
+          753
         ],
         [
-          2659,
-          711
+          2686,
+          753
         ],
         [
-          2708,
-          760
+          2735,
+          802
         ]
       ]
     },
@@ -1123,7 +603,7 @@ window.WorldPlan = {
       ]
     },
     {
-      "name": "Skyhaven Hub",
+      "name": "Spawn Hub",
       "type": "city",
       "color": "#e74c3c",
       "points": [
@@ -1188,7 +668,7 @@ window.WorldPlan = {
       "z": 1134
     },
     {
-      "name": "Mosshaven",
+      "name": "Mossport",
       "type": "home",
       "icon": "🏠",
       "color": "#ff9800",
@@ -1228,7 +708,7 @@ window.WorldPlan = {
       "z": 235
     },
     {
-      "name": "Heartwood",
+      "name": "Greenhold",
       "type": "home",
       "icon": "🏠",
       "color": "#ff9800",
@@ -1236,12 +716,12 @@ window.WorldPlan = {
       "z": 939
     },
     {
-      "name": "Skyspire Abbey",
+      "name": "Crystal Abbey",
       "type": "home",
       "icon": "🏠",
       "color": "#ff9800",
-      "x": 2625,
-      "z": 794
+      "x": 2652,
+      "z": 836
     },
     {
       "name": "Eastwood Landing",
@@ -1260,7 +740,7 @@ window.WorldPlan = {
       "z": 1668
     },
     {
-      "name": "Skyhaven Hub",
+      "name": "Spawn Hub",
       "type": "home",
       "icon": "🏠",
       "color": "#ff9800",
@@ -1312,8 +792,8 @@ window.WorldPlan = {
       "type": "danger",
       "icon": "⚠️",
       "color": "#ff9800",
-      "x": 2625,
-      "z": 697
+      "x": 2660,
+      "z": 644
     },
     {
       "name": "Frozen Caves",
